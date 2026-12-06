@@ -56,7 +56,7 @@ export function Footer() {
 
         <div className="pt-8 border-t border-border-subtle flex flex-wrap items-center justify-between gap-4">
           <span className="font-body text-body-sm text-on-surface-muted">
-            © 2026 AETHER. All rights reserved.
+            © 2026 AETHER. All rights reserved. EA ROES.
           </span>
           <span className="font-label text-label-mono text-on-surface-muted">
             INTELLIGENCE BEYOND INFORMATION

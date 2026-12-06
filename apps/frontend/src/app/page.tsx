@@ -37,7 +37,7 @@ export default function HomePage() {
         className="relative min-h-[88vh] flex flex-col justify-between max-w-[1280px] mx-auto px-6 lg:px-8 pt-20 pb-14 lg:pt-28 lg:pb-16"
       >
         <div className="max-w-3xl flex flex-col gap-6">
-          <Badge variant="hero-pill">AETHER INTELLIGENCE // PLATFORM</Badge>
+          <Badge variant="hero-pill">AETHER INTELLIGENCE  PLATFORM</Badge>
 
           <h1 className="font-display text-display-xl-mobile md:text-display-xl text-on-surface text-balance">
             Intelligence Beyond Information.
