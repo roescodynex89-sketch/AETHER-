@@ -155,7 +155,7 @@ Use for:
 - Content-heavy sections.
 - Footer.
 
-This creates visual contrast between spatial storytelling and focused editorial content.
+This creates visual contrast between spatial storytelling and focused editorial contents.
 
 ## 8. Sticky Editorial Split-Screen
 
