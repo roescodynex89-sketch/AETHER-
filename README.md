@@ -1,5 +1,5 @@
 # AETHER — AETHER Intelligence
-
+[live link - https://aether-ten-green.vercel.app/]
 **AETHER** is a fictional AI research brand and marketing website introducing **AETHER Intelligence**—an AI-powered research and intelligence platform concept designed to help users turn complex information into structured insights, reports, and actionable intelligence.
 
 > **MVP Note:** Initial MVP deliverables focus on a responsive multi-page marketing experience with simulated demo interactions, placeholder pricing, and clearly labeled non-production states (no live AI model backend, real authentication, or live checkout in the initial MVP).
